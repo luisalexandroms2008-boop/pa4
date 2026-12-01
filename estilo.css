@@ -1,0 +1,157 @@
+
+body {
+    background-color: #171513;
+    color: #F1E6D2;
+    font-family: Georgia, serif;
+}
+
+/* barra navegacion */
+.barra {
+    background-color: #171513;
+    border-bottom: 3px solid #873D32;
+}
+.navbar-brand {
+    color: #C68B55 !important;
+    font-size: 24px;
+}
+.nav-link {
+    color: #F1E6D2 !important;
+}
+.nav-link:hover {
+    color: #C68B55 !important;
+}
+
+/* titulos */
+.titulo {
+    color: #C68B55;
+    margin-bottom: 20px;
+}
+
+/* carrusel */
+.imagen-carousel {
+    height: 550px;
+    object-fit: cover;
+}
+.carousel-caption {
+    background-color: rgba(23, 21, 19, 0.75);
+    padding: 25px;
+    border-radius: 8px;
+}
+
+/* secciones */
+.seccion {
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+.seccion-oscura {
+    background-color: #29221D;
+}
+
+/* imagenes */
+.imagen-redonda {
+    border-radius: 8px;
+}
+.imagen-tarjeta {
+    height: 280px;
+    object-fit: cover;
+}
+
+/* tarjetas */
+.tarjeta {
+    background-color: #171513;
+    color: #F1E6D2;
+    border: 1px solid #873D32;
+}
+.card-title {
+    color: #C68B55;
+}
+
+/* botones */
+.btn-principal {
+    background-color: #873D32;
+    color: #FFFFFF;
+    border: 1px solid #873D32;
+    padding: 10px 22px;
+}
+.btn-principal:hover {
+    background-color: #632B24;
+    color: #FFFFFF;
+}
+.btn-secundario {
+    background-color: #C68B55;
+    color: #171513;
+    border: 1px solid #C68B55;
+    padding: 10px 22px;
+}
+.btn-secundario:hover {
+    background-color: #A96F3E;
+    color: #FFFFFF;
+}
+
+/* nosotros y contactos encabezado */
+.encabezado {
+    background-color: #29221D;
+    padding: 70px 0;
+    border-bottom: 3px solid #873D32;
+}
+
+/* pilares */
+.pilar {
+    background-color: #171513;
+    border: 1px solid #873D32;
+    padding: 30px;
+    height: 100%;
+}
+.icono-pilar {
+    color: #C68B55;
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+/* formulario */
+.form-control,
+.form-select {
+    background-color: #29221D;
+    color: #F1E6D2;
+    border: 1px solid #C68B55;
+}
+.form-control:focus,
+.form-select:focus {
+    background-color: #29221D;
+    color: #FFFFFF;
+}
+.form-label {
+    color: #C68B55;
+}
+
+/* datos contacto */
+.datos-contacto {
+    background-color: #29221D;
+    padding: 30px;
+    border: 1px solid #873D32;
+    border-radius: 8px;
+}
+.icono-contacto {
+    color: #C68B55;
+    font-size: 20px;
+    margin-right: 8px;
+}
+
+/* redes sociales */
+.icono-red {
+    color: #C68B55;
+    font-size: 25px;
+    margin: 10px;
+    text-decoration: none;
+}
+.icono-red:hover {
+    color: #FFFFFF;
+}
+
+/* pie de pagina */
+.pie {
+    background-color: #0D0C0B;
+    color: #F1E6D2;
+    padding: 35px 0;
+    border-top: 3px solid #873D32;
+}

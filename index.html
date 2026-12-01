@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fuego & Corte Parrillas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark barra">
+        <div class="container">
+             <a class="navbar-brand fw-bold" href="index.html">FUEGO & CORTE</a>
+             <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menu">
+                  <span class="navbar-toggler-icon"></span>
+             </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                     <a class="nav-link active" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                     <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                     <a class="nav-link" href="contactos.html">Contactos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div id="carruselPrincipal" class="carousel slide">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+             <img src="imagenes/imagen 01.jpg" class="d-block w-100 imagen-carousel" alt="parrilla 1">
+                <div class="carousel-caption">
+                    <h1 class="fw-bold text-uppercase">El fuego nos une</h1>
+                    <p class="lead">El auténtico sabor de las parrillas argentinas y americanas.</p>
+                    <a href="contactos.html" class="btn btn-principal">Reserva tu mesa</a>
+                </div>
+          </div>
+            <div class="carousel-item">
+                <img src="imagenes/imagen 2.jpg" class="d-block w-100 imagen-carousel" alt="parrilla 2">
+                <div class="carousel-caption">
+                    <h1 class="fw-bold text-uppercase">Pasión por la parrilla</h1>
+                    <p class="lead">Tradición, calidad y fuego en cada preparación.</p>
+                    <a href="nosotros.html" class="btn btn-principal">Conócenos</a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="imagenes/imagen 3.jpg" class="d-block w-100 imagen-carousel" alt="parrilla 3">
+                <div class="carousel-caption">
+                    <h1 class="fw-bold text-uppercase">Cortes excepcionales</h1>
+                    <p class="lead">Una experiencia para los amantes de la buena carne.</p>
+                    <a href="contactos.html" class="btn btn-principal">Contáctanos</a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button"
+            data-bs-target="#carruselPrincipal" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button"
+            data-bs-target="#carruselPrincipal" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+    </div>
+    <section class="container seccion">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h2 class="titulo text-uppercase fw-bold">Más que una parrilla</h2>
+                <p class="lead">
+                    En Fuego & Corte celebramos la pasión por la carne,
+                    combinando la tradición argentina con el carácter
+                    de los cortes americanos.
+                </p>
+                <p>
+                    Cada preparación nace de la selección de buenos
+                    ingredientes, el respeto por el fuego y el compromiso
+                    con nuestros clientes.
+                </p>
+                <a href="nosotros.html" class="btn btn-secundario">
+                    Conoce nuestra historia
+                </a>
+            </div>
+            <div class="col-md-6 mt-4 mt-md-0">
+                <img src="imagenes/imagen 4.jpg" class="img-fluid imagen-redonda"
+                    alt="chef">
+            </div>
+        </div>
+    </section>
+    <section class="seccion seccion-oscura">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="titulo text-uppercase fw-bold">Nuestras especialidades</h2>
+                <p class="lead">Dos tradiciones, una misma pasión.</p>
+            </div>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card tarjeta">
+                        <img src="imagenes/imagen 5.jpg"
+                            class="card-img-top imagen-tarjeta"
+                            alt="argentina">
+                        <div class="card-body">
+                            <h3 class="card-title fw-bold">Cortes argentinos</h3>
+                            <p class="card-text">
+                                Sabores tradicionales, cortes seleccionados
+                                y el inconfundible estilo de la parrilla argentina.
+                            </p>
+                            <a href="contactos.html" class="btn btn-principal">
+                                Más información
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card tarjeta">
+                        <img src="imagenes/imagen 6.jpg"
+                            class="card-img-top imagen-tarjeta"
+                            alt="americano">
+                        <div class="card-body">
+                            <h3 class="card-title fw-bold">Cortes americanos</h3>
+                            <p class="card-text">
+                                Cortes de gran carácter, preparados a la
+                                parrilla para destacar su sabor y textura.
+                            </p>
+                            <a href="contactos.html" class="btn btn-principal">
+                                Más información
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="container text-center seccion">
+        <h2 class="titulo text-uppercase fw-bold">El fuego está encendido</h2>
+        <p class="lead">
+            Ven y disfruta de una experiencia hecha para los amantes de la parrilla.
+        </p>
+        <a href="contactos.html" class="btn btn-principal">
+            Visítanos
+        </a>
+    </section>
+    <footer class="pie">
+        <div class="container text-center">
+            <h4 class="fw-bold">FUEGO & CORTE</h4>
+            <p>La pasión por la carne y el fuego.</p>
+            <a href="https://www.instagram.com/" class="icono-red">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/" class="icono-red">
+                <i class="bi bi-facebook"></i>
+            </a>
+            <p class="mt-3">© 2026 Fuego & Corte. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</html>
